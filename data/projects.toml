@@ -99,3 +99,15 @@ name = "wttm"
 description = "Welcome To The Matrix: a first-person Elm + Three.js landing page."
 url = "https://wttm-demo.pages.dev"
 source = "https://github.com/ananthb/wttm"
+
+[[items]]
+name = "dhcp-121"
+description = "Calculate DHCPv4 classless static routes for Option 121."
+url = "https://ananthb.github.io/dhcp-121/"
+source = "https://github.com/ananthb/dhcp-121"
+
+[[items]]
+name = "uts-qr"
+description = "Generate demonstration QR codes for UTS stations in the browser."
+url = "https://ananthb.github.io/uts-qr/"
+source = "https://github.com/ananthb/uts-qr"

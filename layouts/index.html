@@ -11,8 +11,8 @@
     {{- if gt (len $featuredProjects) 0 }}
       <section class="projects-section">
         <div class="projects-header">
-          <h2>Projects</h2>
-          <a href="/projects/" class="projects-more">All projects &rarr;</a>
+          <h2>Code</h2>
+          <a href="/code/" class="projects-more">All code &rarr;</a>
         </div>
         {{ partial "projects-grid.html" (dict "items" $featuredProjects) }}
       </section>
