@@ -5,9 +5,5 @@
       {{ with .Content }}{{ . }}{{ end }}
       {{ partial "projects-grid.html" (dict "items" hugo.Data.projects.items) }}
     </section>
-    <section>
-      <h2>Archived projects</h2>
-      {{ partial "projects-grid.html" (dict "items" hugo.Data.projects.archived) }}
-    </section>
   </main>
 {{ end }}
