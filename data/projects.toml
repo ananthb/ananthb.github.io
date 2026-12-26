@@ -23,14 +23,12 @@ featured = true
 [[items]]
 name = "scurry"
 description = "Share one mouse and keyboard across machines over BLE HID via an ESP32-C3 dongle."
-docs = "https://ananthb.github.io/scurry/"
 source = "https://github.com/ananthb/scurry"
 featured = true
 
 [[items]]
 name = "xmorph"
 description = "Replace your running Linux rootfs with a new one without rebooting."
-docs = "https://ananthb.github.io/xmorph/"
 source = "https://github.com/ananthb/xmorph"
 featured = true
 
@@ -44,7 +42,6 @@ featured = true
 [[items]]
 name = "airsupply"
 description = "Local control and data export for the ResMed AirMini CPAP over Bluetooth Classic."
-docs = "https://ananthb.github.io/airsupply/"
 source = "https://github.com/ananthb/airsupply"
 
 [[items]]
@@ -73,7 +70,6 @@ source = "https://github.com/ananthb/jughead"
 [[items]]
 name = "nixos-config"
 description = "Reusable NixOS, nix-darwin, and home-manager modules."
-docs = "https://ananthb.github.io/nixos-config/"
 source = "https://github.com/ananthb/nixos-config"
 
 [[items]]
@@ -91,13 +87,11 @@ source = "https://github.com/ananthb/hlmblue"
 [[items]]
 name = "hass-ble-scales"
 description = "Home Assistant integration for broadcast BLE bathroom scales — no pairing, no cloud."
-docs = "https://ananthb.github.io/hass-ble-scales/"
 source = "https://github.com/ananthb/hass-ble-scales"
 
 [[items]]
 name = "hass-addons"
 description = "Home Assistant add-ons for network measurement probes (RIPE Atlas & Globalping)."
-docs = "https://ananthb.github.io/hass-addons/"
 source = "https://github.com/ananthb/hass-addons"
 
 [[items]]
