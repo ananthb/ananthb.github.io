@@ -41,8 +41,9 @@ featured = true
 
 [[items]]
 name = "airsupply"
-description = "Local control and data export for the ResMed AirMini CPAP over Bluetooth Classic."
+description = "Monitor and control a ResMed AirMini CPAP over Bluetooth with a Home Assistant add-on and a Rust library."
 source = "https://github.com/ananthb/airsupply"
+featured = true
 
 [[items]]
 name = "ht32-panel"
@@ -111,3 +112,97 @@ name = "uts-qr"
 description = "Generate demonstration QR codes for UTS stations in the browser."
 url = "https://ananthb.github.io/uts-qr/"
 source = "https://github.com/ananthb/uts-qr"
+
+[[items]]
+name = "ansible-role-scx"
+description = "Install sched_ext userspace schedulers with Ansible."
+source = "https://github.com/ananthb/ansible-role-scx"
+
+[[items]]
+name = "botrelay-rs"
+description = "Relay messages and replies between Telegram and Discord bots with Rust on Cloudflare Workers."
+source = "https://github.com/ananthb/botrelay-rs"
+
+[[items]]
+name = "go-vanity"
+description = "Serve custom Go module import paths from a Cloudflare Worker."
+source = "https://github.com/ananthb/go-vanity"
+
+[[items]]
+name = "nomad-driver-cri"
+description = "Run Nomad tasks on container runtimes that implement the Kubernetes Container Runtime Interface."
+source = "https://github.com/ananthb/nomad-driver-cri"
+
+[[items]]
+name = "openwebui-tools"
+description = "Connect Open WebUI to Seafile, Mealie, Immich and Obsidian Fast Note Sync through MCP."
+source = "https://github.com/ananthb/openwebui-tools"
+
+[[items]]
+name = "systemd-cri"
+description = "A container runtime that uses systemd to manage workloads through the Kubernetes Container Runtime Interface."
+source = "https://github.com/ananthb/systemd-cri"
+
+[[items]]
+name = "calculon.tech"
+description = "An interactive terminal homepage built with Elm, with a built-in pinball game."
+url = "https://calculon.tech/"
+source = "https://github.com/calculon-tech/calculon.tech"
+
+[[items]]
+name = "mandapam-theme"
+description = "A Hugo theme for wedding halls and event venues."
+docs = "https://calculon-tech.github.io/mandapam-theme/"
+source = "https://github.com/calculon-tech/mandapam-theme"
+
+[[archived]]
+name = "binder"
+description = "A campus social network for finding study partners."
+source = "https://github.com/ananthb/binder"
+
+[[archived]]
+name = "chonker"
+description = "Download large files in parallel chunks with Go."
+docs = "/articles/chonker/"
+source = "https://github.com/ananthb/chonker"
+
+[[archived]]
+name = "elm-asn1"
+description = "An ASN.1 library for Elm."
+source = "https://github.com/ananthb/elm-asn1"
+
+[[archived]]
+name = "elm-vcard"
+description = "Create and parse vCards in Elm."
+source = "https://github.com/ananthb/elm-vcard"
+
+[[archived]]
+name = "fly-podman-daemon"
+description = "Build OCI images with rootless Podman on Fly.io."
+source = "https://github.com/ananthb/fly-podman-daemon"
+
+[[archived]]
+name = "half-n-half"
+description = "A URL roulette app for Reddit’s FiftyFifty community."
+source = "https://github.com/ananthb/half-n-half"
+
+[[archived]]
+name = "obsidian-livesync-portal"
+description = "A self-hosted OIDC portal for Obsidian LiveSync."
+source = "https://github.com/ananthb/obsidian-livesync-portal"
+
+[[archived]]
+name = "restic-systemd"
+description = "Systemd units for scheduling restic backups."
+source = "https://github.com/ananthb/restic-systemd"
+
+[[archived]]
+name = "runz"
+description = "A Zig library for OCI registries, image builds and Containerfile parsing."
+docs = "https://ananthb.github.io/runz/"
+source = "https://github.com/ananthb/runz"
+
+[[archived]]
+name = "thttpd-container"
+description = "A minimal container image for the thttpd web server."
+source = "https://github.com/ananthb/thttpd-container"
