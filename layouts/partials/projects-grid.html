@@ -1,0 +1,15 @@
+{{- $items := .items -}}
+<div class="projects-grid">
+  {{- range $items }}
+    {{- $primary := .url | default (.docs | default .source) -}}
+    <article class="project-card">
+      <h3><a href="{{ $primary }}">{{ .name }}</a></h3>
+      <p>{{ .description }}</p>
+      <div class="project-links">
+        {{- with .url }}<a href="{{ . }}">Site</a>{{- end }}
+        {{- with .docs }}<a href="{{ . }}">Docs</a>{{- end }}
+        {{- with .source }}<a href="{{ . }}">Source</a>{{- end }}
+      </div>
+    </article>
+  {{- end }}
+</div>

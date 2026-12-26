@@ -1,0 +1,81 @@
+baseURL = 'https://ananthb.github.io/'
+languageCode = 'en-in'
+title = 'Coredump'
+
+[module]
+[[module.imports]]
+path = "github.com/ananthb/jughead"
+
+enableGitInfo = true
+
+# Site parameters
+[params]
+logo = "logo.svg"
+headerLogo = "logo-large.svg"
+hideTitle = true
+
+# Theme: "ink" (newspaper/OLED), "earth" (rust/slate), or "synth" (80s neon)
+theme = "synth"
+# Theme mode: "auto" (follows system), "light", or "dark"
+themeMode = "auto"
+
+serviceWorker = true
+
+subtitle = "Ananth's tech blog."
+description = "Ananth's tech blog."
+
+mainSections = ["articles", "links"]
+
+siteRepo = "https://github.com/ananthb/ananthb.github.io"
+
+# Socials
+[[params.social]]
+name = "GitHub"
+icon = "github"
+url = "https://github.com/ananthb"
+[[params.social]]
+name = "X"
+icon = "x"
+url = "https://x.com/ananthbh"
+[[params.social]]
+name = "LinkedIn"
+icon = "linkedin"
+url = "https://www.linkedin.com/in/ananth-bh"
+[[params.social]]
+name = "Telegram"
+icon = "telegram"
+url = "https://t.me/badrobut"
+[[params.social]]
+name = "Discord"
+icon = "discord"
+url = "https://discord.com/users/ananthbh"
+[[params.social]]
+name = "Matrix"
+icon = "matrix"
+url = "https://matrix.to/#/@stum:matrix.org"
+
+[[menu.main]]
+name = "Articles"
+url = "/articles/"
+weight = 1
+
+[[menu.main]]
+name = "Projects"
+url = "/projects/"
+weight = 2
+
+[[menu.main]]
+name = "Calculon Tech"
+url = "https://calculon.tech"
+weight = 3
+
+[[menu.main]]
+name = "Build-A-NAS"
+url = "https://forms.gle/nUf6sHdFPuy3SUA86"
+weight = 4
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = true

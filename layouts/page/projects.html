@@ -1,0 +1,9 @@
+{{ define "main" }}
+  <main class="container">
+    <section>
+      <h1>{{ .Title }}</h1>
+      {{ with .Content }}{{ . }}{{ end }}
+      {{ partial "projects-grid.html" (dict "items" .Site.Data.projects.items) }}
+    </section>
+  </main>
+{{ end }}

@@ -1,0 +1,386 @@
+/* coredump.blog site-specific styling */
+
+#site-nav #site-logo {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+#site-nav #site-logo img {
+  height: 6rem;
+  width: auto;
+  transition: filter 220ms ease, transform 220ms ease;
+}
+
+@media (max-width: 640px) {
+  #site-nav #site-logo img {
+    height: 4.25rem;
+  }
+}
+
+/* Synth Light (Trapper Keeper / 80s Memphis) logo badge */
+html[data-theme="synth"] #site-nav #site-logo,
+html[data-theme="synth-light"] #site-nav #site-logo {
+  padding: 0.45rem 0.65rem;
+  background: linear-gradient(135deg, #fffdf5 0%, #f6efff 100%);
+  border: 2.5px solid #1a0933;
+  border-radius: 6px;
+  box-shadow: 5px 5px 0 #ff1e8e;
+}
+
+html[data-theme="synth"] #site-nav #site-logo:hover,
+html[data-theme="synth-light"] #site-nav #site-logo:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 #00b8a9;
+}
+
+html[data-theme="synth"] #site-nav #site-logo img,
+html[data-theme="synth-light"] #site-nav #site-logo img {
+  filter: drop-shadow(3px 3px 0 #1a0933);
+}
+
+/* Synth Dark (Outrun) electric cyan + hot magenta neon logo aura */
+@keyframes coredump-neon-pulse {
+  from {
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.9))
+      drop-shadow(0 0 10px rgba(0, 240, 255, 0.85))
+      drop-shadow(0 0 22px rgba(255, 42, 133, 0.65));
+  }
+  to {
+    filter: drop-shadow(0 0 4px rgba(255, 255, 255, 1))
+      drop-shadow(0 0 16px rgba(0, 240, 255, 1))
+      drop-shadow(0 0 32px rgba(255, 42, 133, 0.9));
+  }
+}
+
+html[data-theme="synth-dark"] #site-nav #site-logo {
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+html[data-theme="synth-dark"] #site-nav #site-logo:hover {
+  transform: scale(1.03);
+  box-shadow: none;
+}
+
+html[data-theme="synth-dark"] #site-nav #site-logo img {
+  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.9))
+    drop-shadow(0 0 10px rgba(0, 240, 255, 0.85))
+    drop-shadow(0 0 22px rgba(255, 42, 133, 0.65));
+}
+
+html[data-theme="synth-dark"] #site-nav #site-logo:hover img {
+  animation: coredump-neon-pulse 1.6s ease-in-out infinite alternate;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-theme="synth"] #site-nav #site-logo {
+    padding: 0;
+    background: none;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  html[data-theme="synth"] #site-nav #site-logo:hover {
+    transform: scale(1.03);
+    box-shadow: none;
+  }
+
+  html[data-theme="synth"] #site-nav #site-logo img {
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.9))
+      drop-shadow(0 0 10px rgba(0, 240, 255, 0.85))
+      drop-shadow(0 0 22px rgba(255, 42, 133, 0.65));
+  }
+
+  html[data-theme="synth"] #site-nav #site-logo:hover img {
+    animation: coredump-neon-pulse 1.6s ease-in-out infinite alternate;
+  }
+}
+
+/* Homepage hero intro card (compact so Featured VHS cards stay above the fold) */
+html[data-theme^="synth"] main.container > article:not(:has(> header)) {
+  max-width: none;
+  margin-block: 0.5rem 1.75rem;
+  padding: 1.05rem 1.4rem;
+}
+
+html[data-theme^="synth"] main.container > article:not(:has(> header)) main > :first-child {
+  margin-block-start: 0;
+}
+
+html[data-theme^="synth"] main.container > article:not(:has(> header)) main > :last-child {
+  margin-block-end: 0;
+}
+
+html[data-theme^="synth"] main.container > article:not(:has(> header)) p {
+  margin-block: 0.35rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #site-nav #site-logo,
+  #site-nav #site-logo img {
+    transition: none;
+  }
+
+  html[data-theme="synth-dark"] #site-nav #site-logo:hover img,
+  html[data-theme="synth"] #site-nav #site-logo:hover img {
+    animation: none;
+  }
+}
+
+/* ============================================================
+   Mailing list signup CTA (.newsletter-box)
+   Site-local, scoped to the synth theme. Matches the VHS
+   post-card + synth-btn look via the --synth-* tokens so it
+   follows light/dark automatically.
+   ============================================================ */
+
+html[data-theme^="synth"] .newsletter-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem 1.75rem;
+  margin-block: 0.5rem 2rem;
+  padding: 1.75rem clamp(1.25rem, 4vw, 2rem);
+  background: var(--synth-surface);
+  border: var(--synth-border-width) solid var(--synth-border-color);
+  border-radius: var(--synth-radius);
+  box-shadow: var(--synth-card-shadow);
+  overflow: hidden;
+}
+
+/* Tri-color VHS label stripe across the top */
+html[data-theme^="synth"] .newsletter-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 7px;
+}
+
+html[data-theme="synth"] .newsletter-box::before,
+html[data-theme="synth-light"] .newsletter-box::before {
+  background: linear-gradient(
+    90deg,
+    #ff1e8e 0% 33.3%,
+    #ffde00 33.3% 66.6%,
+    #00b8a9 66.6% 100%
+  );
+  border-bottom: 2px solid #1a0933;
+}
+
+html[data-theme="synth-dark"] .newsletter-box::before {
+  background: linear-gradient(
+    90deg,
+    #ff2a85 0%,
+    #b967ff 38%,
+    #00f0ff 72%,
+    #ffe600 100%
+  );
+  box-shadow: 0 0 12px rgba(255, 42, 133, 0.65);
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-theme="synth"] .newsletter-box::before {
+    background: linear-gradient(
+      90deg,
+      #ff2a85 0%,
+      #b967ff 38%,
+      #00f0ff 72%,
+      #ffe600 100%
+    );
+    box-shadow: 0 0 12px rgba(255, 42, 133, 0.65);
+  }
+}
+
+html[data-theme^="synth"] .newsletter-copy {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+html[data-theme^="synth"] .newsletter-copy h2 {
+  margin-block: 0 0.35rem;
+  font-family: var(--synth-font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+html[data-theme^="synth"] .newsletter-copy p {
+  margin-block: 0;
+  color: var(--synth-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+html[data-theme^="synth"] .newsletter-form {
+  flex: 1 1 16rem;
+  min-width: 0;
+  margin-block: 0;
+}
+
+html[data-theme^="synth"] .newsletter-label {
+  display: block;
+  margin-block: 0 0.4rem;
+  font-family: var(--pico-font-family-monospace);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--synth-text);
+}
+
+html[data-theme^="synth"] .newsletter-control {
+  display: flex;
+  align-items: stretch;
+  gap: 0.6rem;
+}
+
+html[data-theme^="synth"] .newsletter-control input[type="email"] {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: auto;
+  height: auto;
+  margin-block: 0;
+  padding: 0.6rem 0.8rem;
+  font-family: var(--pico-font-family);
+  font-size: 1rem;
+  color: var(--synth-text);
+  background: var(--synth-surface-alt);
+  border: var(--synth-border-width) solid var(--synth-border-color);
+  border-radius: 4px;
+}
+
+html[data-theme^="synth"] .newsletter-control input[type="email"]::placeholder {
+  color: var(--synth-muted);
+  opacity: 0.8;
+}
+
+html[data-theme^="synth"] .newsletter-control input[type="email"]:focus-visible {
+  outline: 2px solid var(--synth-pink);
+  outline-offset: 2px;
+}
+
+html[data-theme^="synth"] .newsletter-submit {
+  flex-shrink: 0;
+  width: auto;
+  margin-block: 0;
+  padding: 0.6rem 1.1rem;
+  font-family: var(--synth-font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  background: var(--synth-btn-bg);
+  color: var(--synth-btn-color);
+  border: var(--synth-border-width) solid var(--synth-border-color);
+  border-radius: 4px;
+  box-shadow: var(--synth-btn-shadow);
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.14s ease,
+    background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+html[data-theme^="synth"] .newsletter-submit:focus-visible {
+  outline: 2px solid var(--synth-pink);
+  outline-offset: 2px;
+}
+
+html[data-theme="synth"] .newsletter-submit:hover,
+html[data-theme="synth-light"] .newsletter-submit:hover {
+  background: var(--synth-yellow);
+  color: #1a0933;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #ff1e8e;
+}
+
+html[data-theme="synth-dark"] .newsletter-submit:hover {
+  background: var(--synth-btn-active-bg);
+  color: #ffe600;
+  border-color: #00f0ff;
+  box-shadow: 0 0 14px rgba(0, 240, 255, 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-theme="synth"] .newsletter-submit:hover {
+    background: var(--synth-btn-active-bg);
+    color: #ffe600;
+    border-color: #00f0ff;
+    box-shadow: 0 0 14px rgba(0, 240, 255, 0.55);
+  }
+}
+
+/* Stack the CTA on narrow screens */
+@media (max-width: 640px) {
+  html[data-theme^="synth"] .newsletter-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  html[data-theme^="synth"] .newsletter-control {
+    flex-direction: column;
+  }
+
+  html[data-theme^="synth"] .newsletter-submit {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme^="synth"] .newsletter-submit {
+    transition: none;
+  }
+}
+
+/* Projects showcase (homepage & /projects/) */
+.projects-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.projects-more {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 1rem 1.15rem;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  flex: 1;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}

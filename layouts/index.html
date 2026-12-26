@@ -1,0 +1,53 @@
+{{ define "main" }}
+  <main class="container">
+    {{/* Render homepage intro from content/_index.md */}}
+    {{ with .Content }}
+      <article>
+        <main>{{ . }}</main>
+      </article>
+    {{ end }}
+
+    {{- $featuredProjects := where .Site.Data.projects.items "featured" true -}}
+    {{- if gt (len $featuredProjects) 0 }}
+      <section class="projects-section">
+        <div class="projects-header">
+          <h2>Projects</h2>
+          <a href="/projects/" class="projects-more">All projects &rarr;</a>
+        </div>
+        {{ partial "projects-grid.html" (dict "items" $featuredProjects) }}
+      </section>
+    {{- end }}
+
+    {{ $featured := first 3 (
+      where
+      (where .Site.RegularPages "Type" "in" .Site.Params.mainSections)
+      "Params.categories" "intersect" (slice "featured")
+      )
+    }}
+    {{- if gt (len $featured) 0 }}
+      <section>
+        <h2>{{ T "featured" | title }}</h2>
+        <ul class="post-list">
+          {{ range $featured }}
+            {{ partial "page-list-item.html" . }}
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+
+    {{ $recent := first 10 (where .Site.RegularPages "Type" "in" .Site.Params.mainSections).ByDate.Reverse }}
+    {{- if gt (len $recent) 0 }}
+      <section>
+        <h2>{{ T "new" | title }}</h2>
+        <ul class="post-list">
+          {{ range $recent }}
+            {{ partial "page-list-item.html" . }}
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+
+    {{/* Mailing list signup — site-local CTA posting to listmonk */}}
+    {{ partial "newsletter.html" . }}
+  </main>
+{{ end }}

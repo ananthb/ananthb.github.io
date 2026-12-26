@@ -3,9 +3,6 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [main]
-  schedule:
-    # Refresh weekly so newly published repos and updated descriptions appear automatically.
-    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -25,21 +22,26 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          fetch-depth: 0
 
-      - name: Build OSS index page
-        run: node scripts/build.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25'
+
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.160.0'
+          extended: true
+
+      - name: Build site
+        run: hugo --gc --minify
 
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: public
 
       - id: deploy
         uses: actions/deploy-pages@v4

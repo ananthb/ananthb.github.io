@@ -1,0 +1,107 @@
+[[items]]
+name = "replybots"
+description = "Automatic WhatsApp replies for small businesses on Cloudflare Workers."
+url = "https://replybots.io"
+docs = "https://ananthb.github.io/replybots/"
+source = "https://github.com/ananthb/replybots"
+featured = true
+
+[[items]]
+name = "headwires"
+description = "Declarative, zero-SSH OpenWrt router firmware and controller written in Rust."
+url = "https://headwires.net"
+source = "https://github.com/ananthb/headwires"
+featured = true
+
+[[items]]
+name = "starla"
+description = "Unofficial RIPE Atlas software probe written in Rust."
+docs = "https://ananthb.github.io/starla/"
+source = "https://github.com/ananthb/starla"
+featured = true
+
+[[items]]
+name = "scurry"
+description = "Share one mouse and keyboard across machines over BLE HID via an ESP32-C3 dongle."
+docs = "https://ananthb.github.io/scurry/"
+source = "https://github.com/ananthb/scurry"
+featured = true
+
+[[items]]
+name = "xmorph"
+description = "Replace your running Linux rootfs with a new one without rebooting."
+docs = "https://ananthb.github.io/xmorph/"
+source = "https://github.com/ananthb/xmorph"
+featured = true
+
+[[items]]
+name = "cutout"
+description = "Email alias proxy on Cloudflare Workers."
+docs = "https://ananthb.github.io/cutout/"
+source = "https://github.com/ananthb/cutout"
+featured = true
+
+[[items]]
+name = "airsupply"
+description = "Local control and data export for the ResMed AirMini CPAP over Bluetooth Classic."
+docs = "https://ananthb.github.io/airsupply/"
+source = "https://github.com/ananthb/airsupply"
+
+[[items]]
+name = "ht32-panel"
+description = "Front-panel LCD and RGB LED control for mini PCs with HT32 displays."
+docs = "https://ananthb.github.io/ht32-panel/"
+source = "https://github.com/ananthb/ht32-panel"
+
+[[items]]
+name = "gossipgirl"
+description = "Newsletter and automated digest platform on Cloudflare Workers."
+source = "https://github.com/ananthb/gossipgirl"
+
+[[items]]
+name = "qrkr"
+description = "Customizable QR code generator with SVG and PNG API, without tracking."
+url = "https://qrkr.calculon.tech"
+source = "https://github.com/ananthb/qrkr"
+
+[[items]]
+name = "jughead"
+description = "Clean Hugo blog theme powering this site."
+docs = "https://ananthb.github.io/jughead/"
+source = "https://github.com/ananthb/jughead"
+
+[[items]]
+name = "nixos-config"
+description = "Reusable NixOS, nix-darwin, and home-manager modules."
+docs = "https://ananthb.github.io/nixos-config/"
+source = "https://github.com/ananthb/nixos-config"
+
+[[items]]
+name = "libobsbot"
+description = "Cross-platform Rust SDK for OBSBOT cameras."
+docs = "https://ananthb.github.io/libobsbot/"
+source = "https://github.com/ananthb/libobsbot"
+
+[[items]]
+name = "hlmblue"
+description = "Reverse-engineered BLE protocol for a smart air conditioner, with a web app and Home Assistant component."
+url = "https://hlm.blue"
+source = "https://github.com/ananthb/hlmblue"
+
+[[items]]
+name = "hass-ble-scales"
+description = "Home Assistant integration for broadcast BLE bathroom scales — no pairing, no cloud."
+docs = "https://ananthb.github.io/hass-ble-scales/"
+source = "https://github.com/ananthb/hass-ble-scales"
+
+[[items]]
+name = "hass-addons"
+description = "Home Assistant add-ons for network measurement probes (RIPE Atlas & Globalping)."
+docs = "https://ananthb.github.io/hass-addons/"
+source = "https://github.com/ananthb/hass-addons"
+
+[[items]]
+name = "wttm"
+description = "Welcome To The Matrix: a first-person Elm + Three.js landing page."
+url = "https://wttm-demo.pages.dev"
+source = "https://github.com/ananthb/wttm"
