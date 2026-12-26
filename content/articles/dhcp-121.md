@@ -11,7 +11,7 @@ tags:
 
 * * *
 
-Use [dhcp-121.pages.dev](https://dhcp-121.pages.dev) to calculate DHCP Classless Static Route option (option 121) values.
+Use [ananthb.github.io/dhcp-121/](https://ananthb.github.io/dhcp-121/) to calculate DHCP Classless Static Route option (option 121) values.
 
 <!--more-->
 
@@ -27,7 +27,7 @@ A third option specified in [IETF](https://www.ietf.org/)'s [RFC3442](https://da
 
 While it is trivial (and maybe even fun) to construct DHCP Option 121 values by hand, my calculator website simplifies this process quite a bit.
 
-You can find it here at [dhcp-121.pages.dev](https://dhcp-121.pages.dev). The source code is open-source and available on [GitHub](https://github.com/ananthb/dhcp-121). Let me know if you found it useful!
+You can find it here at [ananthb.github.io/dhcp-121/](https://ananthb.github.io/dhcp-121/). The source code is open-source and available on [GitHub](https://github.com/ananthb/dhcp-121). Let me know if you found it useful!
 
 ## Classless Static Routes via DHCP Option 121
 
@@ -38,8 +38,7 @@ The DHCP option value is specified as a compact, space-conscious hex-encoded str
 | 0.0.0.0/0 | 10.0.0.1 |
 | 10.10.0.0/16 | 192.168.1.1 |
 
-The option 121 value in hexadecimal for the above table works out to [`000a000001100a0a0000c0a80101`](https://dhcp-121.pages.dev/#000a000001100a0a0000c0a80101
-) .
+The option 121 value in hexadecimal for the above table works out to [`000a000001100a0ac0a80101`](https://ananthb.github.io/dhcp-121/#000a000001100a0ac0a80101).
 
 ### Let's Calculate Option 121 values
 
@@ -71,4 +70,4 @@ Output: `000a000001100a0a`
 
 3. Finally, we encode the IP address in hex and add it to the output.
 
-Output: `000a000001100a0a0000c0a80101`
+Output: `000a000001100a0ac0a80101`
