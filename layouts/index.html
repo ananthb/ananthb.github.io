@@ -7,7 +7,7 @@
       </article>
     {{ end }}
 
-    {{- $featuredProjects := where .Site.Data.projects.items "featured" true -}}
+    {{- $featuredProjects := where hugo.Data.projects.items "featured" true -}}
     {{- if gt (len $featuredProjects) 0 }}
       <section class="projects-section">
         <div class="projects-header">
@@ -35,6 +35,8 @@
       </section>
     {{ end }}
 
+    {{ partial "newsletter.html" . }}
+
     {{ $recent := first 10 (where .Site.RegularPages "Type" "in" .Site.Params.mainSections).ByDate.Reverse }}
     {{- if gt (len $recent) 0 }}
       <section>
@@ -47,7 +49,5 @@
       </section>
     {{ end }}
 
-    {{/* Mailing list signup — site-local CTA posting to listmonk */}}
-    {{ partial "newsletter.html" . }}
   </main>
 {{ end }}
