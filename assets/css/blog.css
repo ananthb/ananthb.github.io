@@ -1,3 +1,7 @@
+html[data-theme^="synth"] #site-nav h1 a {
+  text-transform: none;
+}
+
 /* Homepage hero intro card (compact so Featured VHS cards stay above the fold) */
 html[data-theme^="synth"] main.container > article:not(:has(> header)) {
   max-width: none;
