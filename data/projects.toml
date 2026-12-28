@@ -82,7 +82,7 @@ source = "https://github.com/ananthb/libobsbot"
 [[items]]
 name = "hlmblue"
 description = "Reverse-engineered BLE protocol for a smart air conditioner, with a web app and Home Assistant component."
-url = "https://hlm.blue"
+url = "https://ananthb.github.io/hlmblue/"
 source = "https://github.com/ananthb/hlmblue"
 
 [[items]]
